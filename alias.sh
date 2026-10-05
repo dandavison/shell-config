@@ -40,7 +40,7 @@ alias -g ggot="':(exclude)*pb.go' ':(exclude)*gen.go' ':(exclude)*mock.go' ':(ex
 alias -g rgo="-g '*.go' -g '\!*pb.go' -g '\!*test.go' -g '\!*mock.go'"
 alias -g gpy="':(exclude)*_pb2_*' ':(exclude)*_pb2.*' ':(exclude)*_generated*'"
 alias -g snap='$(git-snapshot)'
-alias _gl='git log --date relative --color=always --format="%n%n▸ %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n    %C(green)%s%C(auto)"'
+alias _gl='git log --date relative --color=always --pretty=commit-format'
 alias ..='cd ..'
 alias ai-local-model-serve='mlx-serve'
 alias ansifilter="perl -pe 's/\e\[[0-9;]*[mK]//g'"
@@ -196,7 +196,7 @@ alias grv='git revert --no-edit'
 alias grva='git revert --abort'
 alias grvh='git revert --no-edit HEAD'
 alias grvs='git show | git apply -R -'
-alias gs='git show'
+alias gs='git show --pretty=commit-format-full'
 alias gss='gs --stat=256,256'
 alias gst='gitu'
 alias gsta='git stash apply'
@@ -264,7 +264,7 @@ alias rgc='rg --color=always'
 alias rgd=rg-delta
 alias rm-pyc="find . -type f -name '*.pyc' -delete"
 alias rm-tex='rm -v *.{aux,log,out,toc}'
-alias s='git show'
+alias s='git show --pretty=commit-format-full'
 alias ssh='ssh -A'
 alias tags='git fetch --tags && git tag | sort -V | rg -v "^v\."'
 alias tda='temporal-delete-all'
