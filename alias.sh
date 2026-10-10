@@ -127,13 +127,14 @@ alias gdwwc='gdww --cached'
 alias gf='git fixup'
 alias gfo='git fetch origin'
 alias gfob='git fetch origin $(git rev-parse --abbrev-ref HEAD)'
-# Fetch origin/main and force local main to match it. Works even when main is
-# checked out in another worktree; when it's checked out here, fast-forward the
-# working tree along with the ref instead of just moving the ref.
+# Fetch origin/main and fast-forward local main to match it. If main is checked
+# out in some worktree, fast-forward that worktree; otherwise just move the ref.
 gfom() {
   git fetch origin main || return
-  if [ "$(git symbolic-ref --short HEAD 2>/dev/null)" = main ]; then
-    git merge --ff-only origin/main
+  local main_worktree
+  main_worktree=$(git worktree list --porcelain | awk '/^worktree /{w=substr($0,10)} $0=="branch refs/heads/main"{print w}')
+  if [ -n "$main_worktree" ]; then
+    git -C "$main_worktree" merge --ff-only origin/main
   else
     git update-ref refs/heads/main origin/main
   fi
