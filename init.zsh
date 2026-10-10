@@ -17,7 +17,7 @@ source path-macos.sh
 source completion.sh
 source zsh/prompt.zsh
 source zsh/bindings.zsh
-source zsh/agent.zsh
+source ~/src/agent-tools/shell/agent.zsh
 source ~/src/wormhole/shell/lib.sh
 source secret.sh
 source zsh/atuin-history/atuin.zsh
