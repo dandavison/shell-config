@@ -19,6 +19,7 @@ load-completions() {
     _cached wormhole  wormhole completion zsh
     _cached should    env _SHOULD_COMPLETE=source_zsh should
     _cached delta     delta --generate-completion zsh
+    _cached agent     env _AGENT_COMPLETE=zsh_source agent
     # _cached uv        uv generate-shell-completion zsh
     # _cached neomorphus env _NEOMORPHUS_COMPLETE=zsh_source neomorphus
     # compdef neo=neomorphus
