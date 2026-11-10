@@ -518,8 +518,8 @@ __git_ps1 ()
 		if [ -n "${GIT_PS1_SHOWDIRTYSTATE-}" ] &&
 		   [ "$(git config --bool bash.showDirtyState)" != "false" ]
 		then
-			git diff --no-ext-diff --quiet || w="$GIT_PS1_UNSTAGED"
-			git diff --no-ext-diff --cached --quiet || i="$GIT_PS1_STAGED"
+			git diff --no-ext-diff --ignore-submodules=dirty --quiet || w="$GIT_PS1_UNSTAGED"
+			git diff --no-ext-diff --ignore-submodules=dirty --cached --quiet || i="$GIT_PS1_STAGED"
 			if [ -z "$short_sha" ] && [ -z "$i" ]; then
 				i="#"
 			fi
