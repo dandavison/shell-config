@@ -227,7 +227,7 @@ alias lp='glp'
 alias ls='/opt/homebrew/opt/coreutils/libexec/gnubin/ls -N --color=tty --hide=__pycache__' # --git-ignore ; --hide="*."{aux,out,log} if you get very annoyed by LaTeX
 alias lsof-ports-all='sudo lsof -i -n -P'
 alias lsof-ports='sudo lsof -i -n -P | rg -i LISTEN'
-alias m='micro'
+alias m='tui-editor'
 alias make-explain="make -rnd | perl -p -e 's,(^ +),\1\1\1\1,'"
 alias mathematica='open -a /Applications/Mathematica.app'
 alias mk='mkdir -p'
