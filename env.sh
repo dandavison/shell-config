@@ -1,5 +1,4 @@
 export ANTHROPIC_MODEL="opus[1m]" # outranks settings.json "model", which /model overwrites
-export BAT_THEME=GitHub
 export COMPOSE_MENU=0 # https://github.com/docker/for-mac/issues/7366
 export DAN_NO_PREEXEC=1
 export DELTA_PAGER='less -R -j.3 -g'
