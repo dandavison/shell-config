@@ -39,7 +39,6 @@ export FZF_DEFAULT_OPTS="\
 --ansi
 --border rounded
 --color light
---cycle
 --exact
 --height 50%
 --info hidden
