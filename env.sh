@@ -28,7 +28,6 @@ export RGI_EDITOR=tui-editor
 export RIPGREP_CONFIG_PATH=~/.config/ripgrep/config
 export WORDCHARS="${WORDCHARS/\//}"
 export WORMHOLE_DEFAULT_PROJECT=temporal
-export WORMHOLE_EDITOR=micro
 export WORMHOLE_SEARCH_PATHS=~/src/temporalio:~/src/temporalio-etc:~/src:~/src/devenv
 export XDG_CACHE_HOME=$HOME/.cache
 export XDG_CONFIG_HOME=$HOME/.config
