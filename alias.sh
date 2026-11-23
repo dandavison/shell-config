@@ -71,7 +71,7 @@ alias dl='delta-toggle line-numbers'
 alias dm='delta-maintenance'
 alias docker-prune-all='docker system prune -a --volumes'
 alias ds='delta-toggle side-by-side'
-alias ee="emacs -nw -q"
+alias e="emacs -nw"
 alias emacs-byte-compile="emacs --batch --eval '(package-initialize)' -f batch-byte-compile"
 alias f='fsi'
 alias fdl="fd -I --color=always --strip-cwd-prefix=always -d1 -l | tr -s ' ' | cut -d' ' -f9-"
