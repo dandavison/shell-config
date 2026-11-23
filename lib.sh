@@ -1,15 +1,3 @@
-# Make the current branch match its upstream. Local commits not on the upstream are discarded
-# (recoverable via reflog; the old SHA is printed). Uncommitted changes are kept; if they conflict
-# with the upstream, reset --keep refuses and nothing changes.
-git-pull-force() {
-	git fetch || return
-	local old
-	old=$(git rev-parse HEAD)
-	git reset --keep '@{u}' || return
-	[ "$old" = "$(git rev-parse HEAD)" ] || echo "was $old"
-}
-
-
 cp() {
     if [[ ! -t 0 && $# -eq 0 ]]; then
         pbcopy
