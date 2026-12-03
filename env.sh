@@ -26,8 +26,6 @@ export PS_LINK_FORMAT=wormhole
 export RGI_EDITOR=tui-editor
 export RIPGREP_CONFIG_PATH=~/.config/ripgrep/config
 export WORDCHARS="${WORDCHARS/\//}"
-export WORMHOLE_DEFAULT_PROJECT=temporal
-export WORMHOLE_SEARCH_PATHS=~/src/temporalio:~/src/temporalio-etc:~/src:~/src/devenv
 export XDG_CACHE_HOME=$HOME/.cache
 export XDG_CONFIG_HOME=$HOME/.config
 export XDG_DATA_HOME=$HOME/.local/share
@@ -57,4 +55,3 @@ unset _ls_colors
 #   Run `texhash`
 
 [ -e /Applications ] && export MANPATH="$MANPATH:/opt/homebrew/opt/coreutils/libexec/gnuman" # $(brew --prefix coreutils) is too slow
-
